@@ -3,6 +3,7 @@
 * Native integer/counting support
 * More robust negative introspection
 * Able to change representation of belief, rather than recant and re-add
+* Able to have differing levels of priority or trust in facts known 
 
 **Agent Features**
 * "Sense of self"
