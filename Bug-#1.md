@@ -1,5 +1,4 @@
-`
-/*Modus Ponens*/
+`/*Modus Ponens*/
 println('If w2knows(p->q) and w2knows(p), then w2knows(q) should be derived').
 command(af(
 	fif(and(w2knows(if(X,Y)),w2knows(X)),
@@ -28,5 +27,4 @@ command(sr).
 command(sdb).
 println('Step once and r should be derived, if it is not, then there is a bug').
 command(sr).
-command(sdb).
-`
+command(sdb).`
