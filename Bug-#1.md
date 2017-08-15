@@ -1,3 +1,4 @@
+`
 /*Modus Ponens*/
 println('If w2knows(p->q) and w2knows(p), then w2knows(q) should be derived').
 command(af(
@@ -28,3 +29,4 @@ command(sdb).
 println('Step once and r should be derived, if it is not, then there is a bug').
 command(sr).
 command(sdb).
+`
