@@ -1,6 +1,6 @@
 **Reasoning Features**
 * Set Reasoning
-* Native integer/counting support
+* Native integer/counting support (Thoughts on Belief Change)
 * More robust negative introspection
 * Able to change representation of belief, rather than recant and re-add
 * Able to have differing levels of priority or trust in facts known
