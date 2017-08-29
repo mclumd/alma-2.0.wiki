@@ -1,6 +1,6 @@
 **Reasoning Features**
 * Set Reasoning
-* Native integer/counting support (Thoughts on Belief Change)
+* Native integer/counting support ([Additional Thoughts](https://github.com/mclumd/Alma-2.0/wiki/Thoughts-on-Change-and-Defaults))
 * More robust negative introspection
 * Able to change representation of belief, rather than recant and re-add
 * Able to have differing levels of priority or trust in facts known
