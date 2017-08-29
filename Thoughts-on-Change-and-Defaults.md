@@ -25,7 +25,7 @@ facts that change quickly (time/location)
 different from a previous value in those cases
 - Could be unreasonable to store data in a temporal fashion
 - Note that this concept is similar to defaults 
-  Example: 
+  Example:  
   Perhaps the system lives in an arid region
   - Slow changing information: The weather is usually dry
   - Fast changing information: Today's humidity is 25%
