@@ -28,7 +28,7 @@ different from a previous value in those cases
   Example: 
   Perhaps the system lives in an arid region
   - Slow changing information: The weather is usually dry
-  - Fast changing information: Today's humidity is 25%
+  - Fast changing information: Today's humidity is 25%  
   If the system is asked what is the weather going to be tommorow
   the response will use the fact that the area is usually dry -> humidity will be ~25%
   Daily humidity may be different and change frequently, but the fact that the region is
