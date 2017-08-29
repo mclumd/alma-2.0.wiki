@@ -24,7 +24,7 @@ facts that change quickly (time/location)
 - Should not reach a contradiction because current value is
 different from a previous value in those cases
 - Could be unreasonable to store data in a temporal fashion
-- Note that this concept is similar to defaults 
+- Note that this concept is similar to defaults  
   Example: 
   Perhaps the system lives in an arid region
   - Slow changing information: The weather is usually dry
