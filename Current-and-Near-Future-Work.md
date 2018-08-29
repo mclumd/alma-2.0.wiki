@@ -1,1 +1,1 @@
-* 
+* Map out requirements and responsibilities - David, later Matt+David
